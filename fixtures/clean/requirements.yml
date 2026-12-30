@@ -1,0 +1,8 @@
+collections:
+  - name: community.general
+    version: ">=12.0.0"
+  - name: https://github.com/example/example.collection.git,v1.2.0
+    type: git
+roles:
+  - src: https://github.com/geerlingguy/ansible-role-docker.git
+    version: v7.4.0

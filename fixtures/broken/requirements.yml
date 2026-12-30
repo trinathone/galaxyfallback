@@ -1,0 +1,14 @@
+collections:
+  - name: community.general
+    version: ">=12.0.0"
+  - name: ansible.posix
+    version: "1.5.4"
+  - name: awx.awx
+  - name: https://github.com/ansible-collections/community.docker.git
+    type: git
+  - name: https://github.com/example/example.collection.git,main
+    type: git
+roles:
+  - src: geerlingguy.docker
+  - src: https://github.com/geerlingguy/ansible-role-docker.git
+    version: v7.4.0
